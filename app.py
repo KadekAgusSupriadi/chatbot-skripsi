@@ -7,7 +7,7 @@ import time
 # --- 1. Konfigurasi Halaman ---
 st.set_page_config(
     page_title="Chatbot Layanan Mandiri BPN Denpasar",
-    page_icon=r"C:\Users\kadek\Documents\chatbotv2\logo\logobpn.png",
+    page_icon=r"https://id.wikipedia.org/wiki/Berkas:Logo_BPN-KemenATR_%282017%29.png",
     layout="wide",
     initial_sidebar_state="expanded"
 )
